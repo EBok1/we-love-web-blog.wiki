@@ -48,3 +48,8 @@ if an idea strikes you as 'not right', always (re)consider why
 think about your language (try using your native tongue) 
 the product is the idea, not just the output  
 collect your own references 
+
+
+tools:
+p5.js 
+canvas sketch 
